@@ -6,7 +6,7 @@ The animated website is a walkthrough. It replays two bundled runs so you can se
 
 The public repository is [github.com/hanjie941/open-onboarding](https://github.com/hanjie941/open-onboarding), MIT licensed. It sits with [Jack Lee's other work](https://mrjacklee.com).
 
-The walkthrough is deployed on Vercel from the `web` directory. Production is ready at [open-onboarding.vercel.app](https://open-onboarding.vercel.app). The intended custom host is `onboarding.mrjacklee.com`. That name is attached to the Vercel project, and the `onboarding` CNAME points at `ce1c9bafca3a98a6.vercel-dns-017.com`. Verification is still pending: Vercel reports the domain unverified because `_vercel.mrjacklee.com` is missing the TXT record `vc-domain-verify=onboarding.mrjacklee.com,3ae719f9942eea5171dc`. HTTPS on the custom domain does not complete yet, so the Vercel URL is the one that serves the demo.
+The walkthrough is deployed on Vercel from the `web` directory. The live custom host is [onboarding.mrjacklee.com](https://onboarding.mrjacklee.com). Vercel reports that domain verified on project `open-onboarding`, and it serves the walkthrough over HTTPS. The same deployment is also at [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
 
 Merchants, reviewers, and the policy set are fictional. There is no real marketplace's rulebook in this repo.
 
@@ -200,11 +200,11 @@ The walkthrough is a static Next.js app on Vercel. The project is `open-onboardi
 | | |
 | --- | --- |
 | Repository | [github.com/hanjie941/open-onboarding](https://github.com/hanjie941/open-onboarding) |
-| Production | [open-onboarding.vercel.app](https://open-onboarding.vercel.app) |
-| Intended host | `onboarding.mrjacklee.com`, verification pending |
+| Live demo | [onboarding.mrjacklee.com](https://onboarding.mrjacklee.com) |
+| Vercel | [open-onboarding.vercel.app](https://open-onboarding.vercel.app) |
 | Portfolio | [mrjacklee.com](https://mrjacklee.com) |
 
-`onboarding` is a CNAME to `ce1c9bafca3a98a6.vercel-dns-017.com`. Vercel still marks `onboarding.mrjacklee.com` unverified. The missing record is a TXT on `_vercel.mrjacklee.com` with value `vc-domain-verify=onboarding.mrjacklee.com,3ae719f9942eea5171dc`. Until that check passes, HTTPS for the custom name does not complete. Use [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
+`onboarding.mrjacklee.com` is verified on the Vercel project and serves the walkthrough. The `onboarding` CNAME points at `ce1c9bafca3a98a6.vercel-dns-017.com`.
 
 Security headers, including a content security policy whose `connect-src` is only `'self'`, are set in [`web/next.config.ts`](web/next.config.ts).
 
@@ -228,7 +228,6 @@ Targets for a future scored run, not results this repo claims:
 - Tracking writes the chase note from a template. It does not ask a model to word it.
 - An ops edit is checked for new digits, not for full entailment.
 - The instruction-line filter is a deterministic guard. It is not a measured injection benchmark.
-- `onboarding.mrjacklee.com` is the intended host. Domain verification is pending, so that name is not serving the demo yet. Production is [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
 
 ## License
 

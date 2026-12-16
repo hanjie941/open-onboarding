@@ -5,7 +5,7 @@ The walkthrough for [open-onboarding](https://github.com/hanjie941/open-onboardi
 - **Demo** (`/demo`) replays two bundled fictional merchants. No key, no model, no MCP connection.
 - **Use your key** (`/app`) explains the local Python command. It does not accept a key and does not call a provider.
 
-Production is [open-onboarding.vercel.app](https://open-onboarding.vercel.app). The intended host is `onboarding.mrjacklee.com`. Verification is pending, so that name is not serving the demo yet. [Jack Lee's portfolio](https://mrjacklee.com) links from the site header.
+The live demo is [onboarding.mrjacklee.com](https://onboarding.mrjacklee.com). The same deployment is at [open-onboarding.vercel.app](https://open-onboarding.vercel.app). [Jack Lee's portfolio](https://mrjacklee.com) links from the site header.
 
 ## Develop
 
@@ -28,5 +28,4 @@ The Vercel project `open-onboarding` already builds this directory.
 
 1. Root directory is `web`. Framework is Next.js. No environment variables.
 2. The content security policy allows `connect-src 'self'` only. Do not add provider hosts.
-3. Production: [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
-4. `onboarding.mrjacklee.com` is attached. The `onboarding` CNAME points at `ce1c9bafca3a98a6.vercel-dns-017.com`. Vercel still reports the domain unverified because `_vercel.mrjacklee.com` is missing `vc-domain-verify=onboarding.mrjacklee.com,3ae719f9942eea5171dc`. HTTPS on the custom domain does not complete yet.
+3. Live demo: [onboarding.mrjacklee.com](https://onboarding.mrjacklee.com). The domain is verified and serves the walkthrough. The same deployment is at [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
