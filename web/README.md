@@ -5,7 +5,7 @@ The walkthrough for [open-onboarding](https://github.com/hanjie941/open-onboardi
 - **Demo** (`/demo`) replays two bundled fictional merchants. No key, no model, no MCP connection.
 - **Use your key** (`/app`) explains the local Python command. It does not accept a key and does not call a provider.
 
-The proposed host, when someone chooses to deploy it, is `onboarding.mrjacklee.com`. DNS is not configured in this repo.
+Production is [open-onboarding.vercel.app](https://open-onboarding.vercel.app). The intended host is `onboarding.mrjacklee.com`. Verification is pending, so that name is not serving the demo yet. [Jack Lee's portfolio](https://mrjacklee.com) links from the site header.
 
 ## Develop
 
@@ -24,9 +24,9 @@ Requires Node 20.9 or newer.
 
 ## Deploy to Vercel
 
-Not deployed from this tree. When you do:
+The Vercel project `open-onboarding` already builds this directory.
 
-1. Import the GitHub repository and set **Root Directory** to `web`.
-2. Keep the Next.js defaults. No environment variables.
-3. The content security policy allows `connect-src 'self'` only. Do not add provider hosts.
-4. Add `onboarding.mrjacklee.com` under Domains only when you want the name, then create the DNS `CNAME` yourself.
+1. Root directory is `web`. Framework is Next.js. No environment variables.
+2. The content security policy allows `connect-src 'self'` only. Do not add provider hosts.
+3. Production: [open-onboarding.vercel.app](https://open-onboarding.vercel.app).
+4. `onboarding.mrjacklee.com` is attached. The `onboarding` CNAME points at `ce1c9bafca3a98a6.vercel-dns-017.com`. Vercel still reports the domain unverified because `_vercel.mrjacklee.com` is missing `vc-domain-verify=onboarding.mrjacklee.com,3ae719f9942eea5171dc`. HTTPS on the custom domain does not complete yet.

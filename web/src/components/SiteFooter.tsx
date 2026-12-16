@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GITHUB_URL } from "@/lib/site";
+import { GITHUB_URL, PORTFOLIO_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -13,6 +13,9 @@ export function SiteFooter() {
           <Link href="/app" className="hover:text-zinc-800">
             Use your key
           </Link>
+          <a href={PORTFOLIO_URL} className="hover:text-zinc-800" target="_blank" rel="noreferrer">
+            Portfolio
+          </a>
           <a href={GITHUB_URL} className="hover:text-zinc-800" target="_blank" rel="noreferrer">
             GitHub
           </a>

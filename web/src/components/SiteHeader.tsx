@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { GITHUB_URL } from "@/lib/site";
+import { GITHUB_URL, PORTFOLIO_URL } from "@/lib/site";
 
 export function Logo() {
   return (
@@ -11,7 +11,7 @@ export function Logo() {
           <path d="M7.2 11.2l1.6 1.6 3.2-3.4" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </span>
-      open-onboarding
+      <span className="hidden sm:inline">open-onboarding</span>
     </span>
   );
 }
@@ -24,12 +24,20 @@ export function SiteHeader() {
           <Logo />
         </Link>
         <nav className="flex items-center gap-1 text-sm" aria-label="Main">
-          <Link href="/demo" className="rounded-md px-3 py-1.5 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900">
+          <Link href="/demo" className="rounded-md px-2 py-1.5 whitespace-nowrap text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 sm:px-3">
             Demo
           </Link>
-          <Link href="/app" className="rounded-md px-3 py-1.5 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900">
+          <Link href="/app" className="rounded-md px-2 py-1.5 whitespace-nowrap text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 sm:px-3">
             Use your key
           </Link>
+          <a
+            href={PORTFOLIO_URL}
+            className="rounded-md px-2 py-1.5 whitespace-nowrap text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 sm:px-3"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Portfolio
+          </a>
           <a
             href={GITHUB_URL}
             className="ml-1 hidden items-center gap-1.5 rounded-md px-3 py-1.5 text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 sm:flex"
