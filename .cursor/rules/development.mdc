@@ -1,0 +1,15 @@
+---
+description: How to test and change the open-onboarding engine and web walkthrough
+alwaysApply: false
+globs:
+  - "src/**/*.py"
+  - "tests/**/*.py"
+  - "web/**/*.{ts,tsx}"
+---
+
+# Development
+
+- Python: `pip install -e ".[dev]"`, then `pytest` and `ruff check src tests evals`. No network in tests.
+- Web: `cd web && npm ci && npm test && npm run typecheck && npm run build`.
+- Changing a bundled packet or proposal requires `open-onboarding export-fixture`. Commit the regenerated `examples/demo` JSON and `web/src/demo/fixture.json`.
+- The walkthrough fixture is a replay. Do not add a server route or a browser call to a model provider.

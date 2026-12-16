@@ -1,0 +1,27 @@
+{
+  "note": "Tiny labeled example for the metric functions. This is not a measured model score.",
+  "predicted": [
+    {"name": "title", "value": "Sunset paddle"}
+  ],
+  "gold": [
+    {"name": "title", "value": "Sunset paddle"},
+    {"name": "price", "value": "86 dollars per person"}
+  ],
+  "documents": {
+    "brochure": "Sunset paddle\n86 dollars per person."
+  },
+  "fields": [
+    {
+      "name": "title",
+      "value": "Sunset paddle",
+      "source_quote": "Sunset paddle",
+      "source_location": "brochure#L1"
+    },
+    {
+      "name": "price",
+      "value": "120 dollars",
+      "source_quote": "120 dollars",
+      "source_location": "brochure#L2"
+    }
+  ]
+}

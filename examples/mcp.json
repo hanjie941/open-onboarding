@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "open-onboarding": {
+      "command": "open-onboarding",
+      "args": ["mcp"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+---
+description: How to run open-onboarding and the rules a listing has to follow
+alwaysApply: true
+---
+
+# open-onboarding
+
+This repository is a quote-checked merchant onboarding demo. When the user asks to onboard a merchant or review a listing, use the CLI as described in `AGENTS.md` (or the `/onboard` and `/review-listing` commands).
+
+- Start with `open-onboarding demo`. It needs no API key.
+- Ops reviews every field before the merchant confirms. Publish only with `open-onboarding publish`. A refusal is the gate working.
+- Every proposed field and flag carries an exact source quote. Do not repair a quote that missed.
+- Never print, log, or commit an API key. Bring-your-own-key is the local Python process. Do not add a provider call to `web/`.
+- Lantern Exchange, its merchants, and its rules are fictional. Do not paste in a real marketplace policy or a real merchant.
